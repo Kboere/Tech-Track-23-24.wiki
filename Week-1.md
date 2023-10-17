@@ -54,9 +54,10 @@ const data = [
 ]
 
 function convertArrayStringsToNumbers() {
-	/* converts the array into all numbers */
+	/* convert the array into only numbers */
         let newArray = data.map(Number);
-
+        
+        /* log the array */
         console.log(newArray)
 }
 ```
