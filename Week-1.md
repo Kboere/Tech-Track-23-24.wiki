@@ -39,6 +39,8 @@ function convertArrayStringsToNumbers() {
         an array containing only numbers and no strings 
         and log the code to the console. */
 }
+
+convertArrayStringsToNumbers();
 ```
   
 </td>
@@ -60,6 +62,8 @@ function convertArrayStringsToNumbers() {
         /* log the array */
         console.log(newArray)
 }
+
+convertArrayStringsToNumbers();
 ```
   
 </td>
