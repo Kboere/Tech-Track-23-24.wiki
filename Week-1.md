@@ -1,4 +1,4 @@
-# Opdracht week 1: **Dinsdag**
+# Opdracht week 1: Dinsdag
 
 The following array contains multiple data types. Normalize them by converting them all to numbers using a function and log the result in the console
 
@@ -8,7 +8,7 @@ The following array contains multiple data types. Normalize them by converting t
 <img width="441" height="1px">
 <p> 
 <small>
-EXAMPLE TEXT
+Given Example
 </small>
 </p>
 </th>
@@ -16,7 +16,7 @@ EXAMPLE TEXT
 <img width="441" height="1">
 <p> 
 <small>
-EXAMPLE TEXT
+My Solution
 </small>
 </p>
 </th>
@@ -47,14 +47,6 @@ EXAMPLE TEXT
 }
 ```
   
-</td>
-</tr>
-<tr>
-<td align="center">
-Column 1
-</td>
-<td align="center">
-Column 2
 </td>
 </tr>
 </table>
