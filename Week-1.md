@@ -6,7 +6,7 @@ The following array contains multiple data types. Normalize them by converting t
 <table>
 <tr>
 <th align="center">
-<img width="441" height="1px">
+<img width="40px" height="1px">
 <p> 
 <small>
 Given Example
