@@ -35,10 +35,9 @@ const data = [
 ]
 
 function convertArrayStringsToNumbers() {
-	/* converts the array into all numbers */
-        let newArray = data.map(Number);
-
-        console.log(newArray)
+	/* Your code here should convert the data array to 
+        an array containing only numbers and no strings 
+        and log the code to the console. */
 }
 ```
   
@@ -55,9 +54,10 @@ const data = [
 ]
 
 function convertArrayStringsToNumbers() {
-	/* Your code here should convert the data array to 
-        an array containing only numbers and no strings 
-        and log the code to the console. */
+	/* converts the array into all numbers */
+        let newArray = data.map(Number);
+
+        console.log(newArray)
 }
 ```
   
