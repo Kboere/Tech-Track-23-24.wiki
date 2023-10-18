@@ -285,7 +285,13 @@ function transformArrOfObj(data) {
     }));
 }
 
-console.log(transformArrOfObj(data));
+const transformedData = transformArrOfObj(data); // Call the function and capture the result.
+
+console.log(transformedData); // Log the transformed data.
+
+/* or console.log(transformArrOfObj(data)); */
+
+
 ```
   
 </td>
