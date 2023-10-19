@@ -552,68 +552,78 @@ generateTable()
 <td>
   
 ```js
+/* Assume we have a normalized dataset to start with */
+
 const data = [
-	{
-		id: 1,
-		name: 'ROBERT',
-		kaas: false,
-		coords: {
-			lat: "52.3676",
-			long: "4.9041"
-		}
-	},
-	{
-		id: "2",
-		name: 'viNcent',
-		kaas: "true",
-		coords: {
-			lat: "52.3676",
-			long: "4.9041"
-		}
-	},
-	{
-		id: 3,
-		name: 'laura',
-		kaas: true,
-		coords: {
-			lat: "52.3676",
-			long: "4.9041"
-		}
-	},
+  {
+    id: 1,
+    name: 'ROBERT',
+    kaas: false,
+    coords: {
+      lat: "52.3676",
+      long: "4.9041"
+    }
+  },
+  {
+    id: "2",
+    name: 'viNcent',
+    kaas: "true",
+    coords: {
+      lat: "52.3676",
+      long: "4.9041"
+    }
+  },
+  {
+    id: 3,
+    name: 'laura',
+    kaas: true,
+    coords: {
+      lat: "52.3676",
+      long: "4.9041"
+    }
+  },
 ]
+
+function transformArrOfObj(data) {
+  return data.map(obj => ({
+    id: parseInt(obj.id), // Ensure 'id' is always a number
+    name: obj.name.charAt(0).toUpperCase() + obj.name.slice(1).toLowerCase(),
+    kaas: String(obj.kaas), // Ensure 'kaas' is always a string
+    Lat_coords: parseFloat(obj.coords.lat), //just gives the lat in numbers, no custom text possible
+    Long_coords: `Long: ${obj.coords.long}` // Customize with text, it then becomes a string instead of Integer
+  }));
+}
+
+const transformedData = transformArrOfObj(data); // Transform the data array
 
 function generateTable() {
   let table = document.querySelector('table')
   let thead = document.querySelector('thead tr')
   let tbody = document.querySelector('tbody')
   
-  
-	/* Generate the table headers in a variable for all the keys */
-	const tableHeaders = Object.keys(data[0])
+  /* Generate the table headers in a variable for all the keys */
+  const tableHeaders = Object.keys(transformedData[0]);
 
-  // for every key in the table I need to create an "th" and then append it to the thead
-	tableHeaders.forEach(key => {
-		const th = document.createElement("th")
-		th.textContent = key
-		thead.appendChild(th)
-	});
+  // for every key in the table I need to create a "th" and then append it to the thead
+  tableHeaders.forEach(key => {
+    const th = document.createElement("th");
+    th.textContent = key;
+    thead.appendChild(th);
+  });
 
-	/* Generate table rows for the data */
-	data.forEach(value => {
+  /* Generate table rows for the transformed data */
+  transformedData.forEach(value => {
+    // create a new element where the value can be placed in
+    const row = document.createElement("tr");
+    tbody.appendChild(row);
 
-        // create a new element where the value can be placed in
-	const row = document.createElement("tr")
-        
-        tbody.appendChild(row)
-
-        // for every value in a key, create a "td" for every value 
-		for (const key in value) {
-			const cell = document.createElement("td");
-			cell.textContent = value[key];
-			row.appendChild(cell);
-		}
-
-	});
+    // for every value in a key, create a "td" for every value 
+    for (const key in value) {
+      const cell = document.createElement("td");
+      cell.textContent = value[key];
+      row.appendChild(cell);
+    }
+  });
   
   console.log(table)
 }
