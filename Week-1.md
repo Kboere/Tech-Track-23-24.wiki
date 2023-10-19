@@ -555,18 +555,30 @@ generateTable()
 const data = [
 	{
 		id: 1,
-		name: 'Robert',
-		kaas: true,
+		name: 'ROBERT',
+		kaas: false,
+		coords: {
+			lat: "52.3676",
+			long: "4.9041"
+		}
 	},
 	{
-		id: 2,
-		name: 'Vincent',
-		kaas: false,
+		id: "2",
+		name: 'viNcent',
+		kaas: "true",
+		coords: {
+			lat: "52.3676",
+			long: "4.9041"
+		}
 	},
 	{
 		id: 3,
-		name: 'Laura',
+		name: 'laura',
 		kaas: true,
+		coords: {
+			lat: "52.3676",
+			long: "4.9041"
+		}
 	},
 ]
 
