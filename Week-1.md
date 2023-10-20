@@ -706,6 +706,9 @@ https://codepen.io/Kevin-boere/pen/yLZBPRq
 <button>darkmode</button>
 ```
 
+***
+
+
 ```css
 .darkmode{
   fill: url(#darkmode1);
@@ -716,6 +719,9 @@ https://codepen.io/Kevin-boere/pen/yLZBPRq
   background-color: #000;
 }
 ```
+
+***
+
 
 ```js
 const darkM = document.querySelector("button")
