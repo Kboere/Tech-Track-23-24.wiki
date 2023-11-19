@@ -1,7 +1,7 @@
 ***
 # 📝 Weekly report
 ## 🗓️ Week 1
-* Algemene review van de week
+* [ 📄 Algemene review van de week](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-1:-algemene-review)
 * [ 🖊️ Opdrachten Dinsdag](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-1:-opdrachten-dinsdag)
 * [ 🖊️ Opdrachten Donderdag](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-1:-opdrachten-donderdag) 
 * [ 🖊️ Opdrachten Vrijdag](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-1:-opdrachten-vrijdag) 
