@@ -1,7 +1,3 @@
-> Algemene review van de week
-  > Opdrachten Dinsdag
-  > Opdrachten Donderdag 
-
 ***
 # 📝 Weekly report
 ## 🗓️ Week 1
@@ -13,9 +9,9 @@
 ## 🗓️ Week 2
 * Algemene review van de week
 * ✍🏻 Opdrachten Dinsdag & Donderdag
-  * [Schetsen concept](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-2:-schetsen-concept)
-  * [Onderzoek & Bronnen](https://github.com/Kboere/Tech-Track-23-24/wiki/week-2:-onderzoek-bronnen)
-* ✍🏻 Opdracht Vrijdag
+  * [✍🏻 Schetsen concept](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-2:-schetsen-concept)
+  * [✍🏻 Onderzoek & Bronnen](https://github.com/Kboere/Tech-Track-23-24/wiki/week-2:-onderzoek-bronnen)
+* [ ✍🏻 Opdracht Vrijdag](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-2:-vrijdag)
 
 > 🗓️ Week 3
   > Algemene review van de week
