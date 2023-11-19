@@ -18,7 +18,7 @@
 * Algemene review van de week
 * 🖊️ Opdrachten Dinsdag
 * 🖊️ Opdrachten Donderdag
-* 🖊️ Gastles Robert Spier
+* [ 🖊️ Gastles Robert Spier](https://github.com/Kboere/Tech-Track-23-24/wiki/week-3:-gastles-robert-spier)
 
 ## 🗓️ Week 4
 * Algemene review van de week
