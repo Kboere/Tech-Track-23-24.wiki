@@ -4,4 +4,8 @@ We zijn nu over de helft en ik heb het idee dat het wel goed komt. Kreeg vorige 
 
 Maandag kwam Danny weer langs voor een gastles om te vertellen over asynchroon programmeren met async/await en promises. Super handig om te weten ook al gebruikte ik dit wel al omdat dit mij in blok tech van het 2e jaar ook al werd aangeleerd. Ik gebruik nog veel Promises omdat dit herkenbaarder en makkelijker voor mij is dan de async/await methode, maar wil er wel voor zorgen dat ik aan het einde mijn project nog eens ga herzien en dan de code aanpassen naar die methode.
 
-Woensdag kwamen er een aantal mensen van Rijkswaterstaat vertellen overeen project die ze hebben gedaan wat enorm interessant was! De methode op hoe ze te werk gingen is precies zoals wij dat doen tijdens de opleiding. En vond het vooral gaaf wat ze met 3D programma's konden zoals 
+Woensdag kwamen er een aantal mensen van Rijkswaterstaat vertellen overeen project die ze hebben gedaan wat enorm interessant was! De methode op hoe ze te werk gingen is precies zoals wij dat doen tijdens de opleiding. En vond het vooral gaaf wat ze met 3D programma's konden zoals blender. Welk denk ik dat deze presentatie nuttiger was geweest als we die in de eerste week kregen.
+
+Dingen die ik verder wel onderzoeken:
+- aync/await juiste gebruik ten opzicht van promises
+- animeren van objecten
