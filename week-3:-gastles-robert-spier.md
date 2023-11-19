@@ -14,7 +14,7 @@ Hier zie je dat we in de parameters van de functie een (e, d) hebben staan. in d
 je de data ook nog wil gebruiken maar dat dus niet meer kan. 
 
 een ander onderwerp ging over hoe je interactie kan toevoegen aan een barchart of andere grafieken. Door namelijk ergens over heen te hoveren of te clicken kun je een tekst veld zichtbaar maken met extra data zodat jr duidelijk kan maken waarom de ene bar hoger als de andere is of om specifieke data te laten zien. zie het voorbeeld hieronder hoe je met D3.text en een string format die interactie kan toevoegen
-```JS
+```Svelte
 function generateStationInfo(trainStations, selectedStation) {
   return trainStations
   .filter((station) => station.properties.name === selectedStation)
