@@ -1,4 +1,4 @@
-# Opdracht week 2: Dinsdag & Donderdag
+# Opdracht week 2: schetsen concept
 
 Do some research on the Subject you want to start your project with.
 
