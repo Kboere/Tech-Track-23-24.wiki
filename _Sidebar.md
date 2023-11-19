@@ -15,6 +15,7 @@
 * ✍🏻 Opdrachten Dinsdag & Donderdag
   * [Schetsen concept](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-2:-schetsen-concept)
   * [Onderzoek & Bronnen](https://github.com/Kboere/Tech-Track-23-24/wiki/week-2:-onderzoek-bronnen)
+* ✍🏻 Opdracht Vrijdag
 
 > 🗓️ Week 3
   > Algemene review van de week
