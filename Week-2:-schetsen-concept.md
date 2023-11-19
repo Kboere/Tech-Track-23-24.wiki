@@ -1,14 +1,15 @@
 # Opdracht week 2: schetsen concept
 
-Do some research on the Subject you want to start your project with.
+Hieronder heb ik in chronologische volgorde hoe ik mijn project wil laten zien.
 
-short summary:
-- My train traject to school
-  - what to show:
-    - 1e slide = intro of subject + graph of all kinds of stations there is in NL (Barchart)
-    - 2e slide = Show my hop-on station (Geldermalsen) with some data.(SVG of Geldermalsen with some key points such as: train station, where i live, and overall people who live here)
-       - 2.1 slide = first station to hop-over (Utrecht CS) + Show linegraph of energie consumption and traveled KM
-       - 2.2 slide = first station to hop-over (Amsterdam Amstel) + Show linegraph of energie consumption and traveled KM
-    - 3rd slide = Not every train travels every day.. (show a top 5 or 10 longest interruptions on my traject when going to school(in a barchart))
-    - 4th slide = Overall energie usage of my traject (linegraph with KM and usage) and how much that would cost in euro + how many sun hours a solar panel should need to compensate that energie kost.
+![schets 1](https://github.com/Kboere/Tech-Track-23-24/blob/main/static/wiki-images/schets1.png)
+> Hierboven wil ik een intro hebben voor het onderwerp. aan de onderkant zie je ook een trein die mee schuift met het beeld. Het word namelijk een horizontale scroll, zodat je in mijn "verhaal" als het ware word meegenomen.
 
+![schets 2](https://github.com/Kboere/Tech-Track-23-24/blob/main/static/wiki-images/schets2.png)
+> Hierboven wil ik een landkaart laten zien met Geldermalsen en wat overig informatie van het treinstation die er is in Geldermalsen (mijn woonplaats).
+
+![schets 3](https://github.com/Kboere/Tech-Track-23-24/blob/main/static/wiki-images/schets3.png)
+> Hierboven wil ik de trein reis simuleren tussen Geldermalsen en Utrecht (GDM en UT). ook wil ik hier laten zien als er een "Disruption" is op dit traject.
+
+![schets 4](https://github.com/Kboere/Tech-Track-23-24/blob/main/static/wiki-images/schets4.png)
+> Hierboven wil ik een totaal beeld laten zien van mijn trein reis.
