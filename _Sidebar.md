@@ -8,20 +8,22 @@
 
 ## 🗓️ Week 2
 * Algemene review van de week
+* Gastles Danny de Vries
 * 🖊️ Opdrachten Dinsdag & Donderdag
   * [Schetsen concept](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-2:-schetsen-concept)
   * [Onderzoek & Bronnen](https://github.com/Kboere/Tech-Track-23-24/wiki/week-2:-onderzoek-bronnen)
 * [ 🖊️ Opdracht Vrijdag](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-2:-vrijdag)
 
-> 🗓️ Week 3
-  > Algemene review van de week
-  > Opdrachten Dinsdag
-  > Opdrachten Donderdag 
+## 🗓️ Week 3
+* Algemene review van de week
+* 🖊️ Opdrachten Dinsdag
+* 🖊️ Opdrachten Donderdag
+* 🖊️ Gastles Robert Spier
 
-> 🗓️ Week 4
-  > Algemene review van de week
-  > Opdrachten Dinsdag
-  > Opdrachten Donderdag 
+## 🗓️ Week 4
+* Algemene review van de week
+* 🖊️ Gastles Danny de vries
+* 🖊️ Gastles Rijkswaterstaat
 
 > 🗓️ Week 5
 
