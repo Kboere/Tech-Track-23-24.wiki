@@ -7,7 +7,7 @@
 * [ 🖊️ Opdrachten Vrijdag](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-1:-opdrachten-vrijdag) 
 
 ## 🗓️ Week 2
-* Algemene review van de week
+* [📄 Algemene review van de week](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-2:-algemene-review)
 * Gastles Danny de Vries
 * 🖊️ Opdrachten Dinsdag & Donderdag
   * [Schetsen concept](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-2:-schetsen-concept)
