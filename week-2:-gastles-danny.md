@@ -1,0 +1,1 @@
+notities van start-up svelte
