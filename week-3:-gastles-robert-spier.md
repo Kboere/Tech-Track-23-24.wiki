@@ -28,9 +28,9 @@ een ander onderwerp ging over hoe je interactie kan toevoegen aan een barchart o
 Een ander onderwerp wat wel een stuk lastiger te begrijpen was voor mij ging over het gebruiken de “.join” methode en de enter(), update() en exit() functies. het ging ook vrij snel maar van wat ik begreep is dat je in deze functies bepaalde functies kunt schrijven om je d3 projecten beter te kunnen laten animeren en dat de performance er ook iets op vooruit zou gaan, in plaats van je hele grafiek opnieuw te laden kan je met de update functie dit doen.
 
 
-Wat kan hiervan meenemen in mijn project?
-Indenk vooral het interactieve gedeelte dat we uitgelegd kregen. vond dat wel heel bruikbaar en zag een aantal methodes doenik nog niet eerder zag en ook verder kan gaan ontdekken die mij kunnen helpen bij het project. hieronder zie je er een aantal van:
+### Wat kan hiervan meenemen in mijn project?
+Indenk vooral het interactieve gedeelte dat we uitgelegd kregen. vond dat wel heel bruikbaar en zag een aantal methodes die ik nog niet eerder zag en ook verder kan gaan ontdekken die mij kunnen helpen bij het project. hieronder zie je er een aantal van:
 
 - .transition()
-- etc.
-- etc.
+- .text()
+- .append()
