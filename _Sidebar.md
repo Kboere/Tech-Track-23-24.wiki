@@ -22,7 +22,7 @@
 
 ## 🗓️ Week 4
 * Algemene review van de week
-* 🖊️ Gastles Danny de vries
+* 🖊️ Gastles Danny de Vries
 * 🖊️ Gastles Rijkswaterstaat
 
 > 🗓️ Week 5
