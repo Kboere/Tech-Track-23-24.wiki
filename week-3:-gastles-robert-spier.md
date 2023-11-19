@@ -14,8 +14,36 @@ Hier zie je dat we in de parameters van de functie een (e, d) hebben staan. in d
 je de data ook nog wil gebruiken maar dat dus niet meer kan. 
 
 een ander onderwerp ging over hoe je interactie kan toevoegen aan een barchart of andere grafieken. Door namelijk ergens over heen te hoveren of te clicken kun je een tekst veld zichtbaar maken met extra data zodat jr duidelijk kan maken waarom de ene bar hoger als de andere is of om specifieke data te laten zien. zie het voorbeeld hieronder hoe je met D3.text en een string format die interactie kan toevoegen
-```
-voorbeeld d3.text ‘ ${d.cars}  cars ‘
+```JS
+function generateStationInfo(trainStations, selectedStation) {
+			return trainStations
+				.filter((station) => station.properties.name === selectedStation)
+				.map((station) => {
+					return `
+            <tr>
+                <td><img src='${station.properties.image}' alt='${station.properties.name}' /></td>
+            </tr>
+			<tr>
+                <td>${station.properties.name} station was build in: </td>
+                <td>${station.properties.build}</td>
+            </tr>
+			<tr>
+                <td>Carriers in this station: </td>
+                <td>${station.properties.carriers}</td>
+            </tr>
+			<tr>
+                <td>Type of station: </td>
+                <td>${station.properties.type}</td>
+            </tr>
+			<tr>
+                <td>Station's coordinates are: </td>
+                <td>${station.geometry.coordinates}</td>
+            </tr>
+			<tr>
+                <td>The NS short-code: </td>
+                <td>${station.properties.code}</td>
+            </tr>
+        `;
 ```
 
 Een ander onderwerp wat wel een stuk lastiger te begrijpen was voor mij ging over het gebruiken de “.join” methode en de enter(), update() en exit() functies. het ging ook vrij snel maar van wat ik begreep is dat je in deze functies bepaalde functies kunt schrijven om je d3 projecten beter te kunnen laten animeren en dat de performance er ook iets op vooruit zou gaan, in plaats van je hele grafiek opnieuw te laden kan je met de update functie dit doen.
