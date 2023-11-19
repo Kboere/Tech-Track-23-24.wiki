@@ -1,4 +1,4 @@
-# Opdracht week 2: Dinsdag
+# Opdracht week 2: Dinsdag & Donderdag
 
 Do some research on the Subject you want to start your project with.
 
