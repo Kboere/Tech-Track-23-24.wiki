@@ -6,8 +6,10 @@ Korte samenvatting van de les:
 In de les hebben we het gehad over een aantal functies die je in je D3 project kunt gebruiken. Sommige dingen wist ik al wel maar veel dingen had ik ook nog nooit gezien omdat we pas net met D3 & Svelte werken.
 
 Het eerste onderwerp ging over het gebruik van “parameters” als je een functie aanmaakt met D3. Zo heb je bijvoorbeeld de “e” van “event”, de “d” van “data” of bijvoorbeeld de “i” van “index”. Vaak geven we 2 parameters mee omdat er een bepaalde volgorde is. kijk maar naar het volgende voorbeeld
-```
-voorbeeld
+```js
+.attr('cy', function (d) {
+ return projection(d.geometry.coordinates)[1];
+})
 ```
 
 Hier zie je dat we in de parameters van de functie een (e, d) hebben staan. in dit geval moet dat omdat we beginnen met een event en data gebruiken vanuit een bepaalde variabele. Wanneer je alleen de (d) zou doen als variabele wordt er gedacht dat het event, denk aan een click, voor de “d” staat terwijl
