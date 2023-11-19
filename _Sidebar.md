@@ -13,7 +13,7 @@
 ## 🗓️ Week 2
 * Algemene review van de week
 * [ ✍🏻 Opdrachten Dinsdag & Donderdag](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-2:-dinsdag-donderdag)
-  *test
+  * test
 
 > 🗓️ Week 3
   > Algemene review van de week
