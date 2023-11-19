@@ -1,4 +1,4 @@
-# Gastcollege Robert
+# Gastles Robert Spier
 
 Vandaag kregen we een gastcollege van Robert Spier, hij was een Leraar bij ons op school maar heeft nu een carrière switch gemaakt en werkt in Amsterdam aan de Zuid-as bij Deloitte.
 
