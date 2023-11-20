@@ -1,4 +1,10 @@
 ***
+# 🎯 Het D3.js project
+* 📚 Wat is het onderwerp
+* ⬇ Hoe installeer je dit project
+
+
+***
 # 📝 Weekly report
 ## 🗓️ Week 1
 * [ 📄 Algemene review van de week](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-1:-algemene-review)
