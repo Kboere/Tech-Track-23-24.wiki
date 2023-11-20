@@ -22,7 +22,7 @@
 
 ## 🗓️ Week 3
 * [📄 Algemene review van de week](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-3:-algemene-review)
-* [🖊️ https://github.com/Kboere/Tech-Track-23-24/wiki/week-3:-opdracht-dinsdag](Opdracht Dinsdag)
+* [ 🖊️ Opdracht Dinsdag](https://github.com/Kboere/Tech-Track-23-24/wiki/week-3:-opdracht-dinsdag)
 * 🖊️ Opdrachten Donderdag
 * [ 🖊️ Gastles Robert Spier](https://github.com/Kboere/Tech-Track-23-24/wiki/week-3:-gastles-robert-spier)
 
