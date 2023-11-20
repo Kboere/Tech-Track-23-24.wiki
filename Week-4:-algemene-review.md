@@ -9,3 +9,4 @@ Woensdag kwamen er een aantal mensen van Rijkswaterstaat vertellen overeen proje
 Dingen die ik verder wel onderzoeken:
 - aync/await juiste gebruik ten opzicht van promises
 - animeren van objecten
+- kijken naar feedback van Rijkswaterstaat
