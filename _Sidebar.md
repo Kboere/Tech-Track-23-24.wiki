@@ -2,6 +2,7 @@
 # 🎯 Het D3.js project
 * 📚 Wat is het onderwerp
 * ⬇ Hoe installeer je dit project
+* ✍🏻 Project Evaluatie
 
 
 ***
@@ -35,5 +36,6 @@
 * [📄 Algemene review van de week](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-5:-algemene-review)
 * [🖊️ Gastles Daniel Staal](https://github.com/Kboere/Tech-Track-23-24/wiki/week-5:-gastles-daniel)
 
-> 🗓️ Week 6
+## 🗓️ Week 6
+* [📄 Algemene review van de week](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-6:-algemene-review)
 ***
