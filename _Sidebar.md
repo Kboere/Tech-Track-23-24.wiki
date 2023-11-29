@@ -31,7 +31,9 @@
 * [🖊️ Gastles Danny de Vries](https://github.com/Kboere/Tech-Track-23-24/wiki/week-4:-gastles-danny)
 * [🖊️ Gastles Rijkswaterstaat](https://github.com/Kboere/Tech-Track-23-24/wiki/week-4:-Gastles-rijkswaterstaat)
 
-> 🗓️ Week 5
+## 🗓️ Week 5
+* [📄 Algemene review van de week](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-5:-algemene-review)
+* [🖊️ Gastles Daniel Staal](https://github.com/Kboere/Tech-Track-23-24/wiki/week-5:-gastles-daniel)
 
 > 🗓️ Week 6
 ***
