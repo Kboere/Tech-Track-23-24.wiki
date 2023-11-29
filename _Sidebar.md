@@ -38,5 +38,5 @@
 
 ## 🗓️ Week 6
 * [📄 Algemene review van de week](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-6:-algemene-review)
-* [📄 Refactoring](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-6:-refactoring)
+* [📄 Refactoring/formatting](https://github.com/Kboere/Tech-Track-23-24/wiki/Week-6:-refactoring)
 ***
