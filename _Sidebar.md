@@ -1,7 +1,7 @@
 ***
 # 🎯 Het D3.js project
 * 📚 Wat is het onderwerp
-* ⬇ Hoe installeer je dit project
+* ⬇ Project design
 * ✍🏻 Project Evaluatie
 
 
