@@ -1,6 +1,5 @@
 ***
 # 🎯 Het D3.js project
-* 📚 Wat is het onderwerp
 * ⬇ Project design
 * ✍🏻 Project Evaluatie
 
