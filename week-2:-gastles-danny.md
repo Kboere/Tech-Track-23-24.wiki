@@ -22,3 +22,4 @@ Zoals ik al zei gebruiken we Node.js om mee te werken en NPM packages te install
 Bundlers zijn build tools die je helpen om code te automatiseren of om te transformeren. Zo kun je bijvoorbeeld van meerdere .SCSS bestanden 1 .CSS bestand maken en dat allemaal automatisch. Enorm handig dus!
 
 ### Boilerplate SvelteKit
+Tijdens de les hebben we een boilerplate geïnstalleerd van Svelte kit via: [SvelteKit](https://kit.svelte.dev/docs/creating-a-project). Dit was best even puzzelen maar si wel gelukt en konden zo verder gaan. Ik heb ook veel van de documentatie gelezen om beter te begrijpen hoe Svelte werkt. Denk dan aa de structuur zoals hoe je pagina's maakt en hoe componenten werken.
