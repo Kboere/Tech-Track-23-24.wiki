@@ -1,7 +1,8 @@
 ***
 # 🎯 Het D3.js project
-* ⬇ Project design
-* ✍🏻 Project Evaluatie
+* [ ⬇ Project design](https://github.com/Kboere/Tech-Track-23-24/wiki/project-design)
+* [ ✍🏻 Project Evaluatie](https://github.com/Kboere/Tech-Track-23-24/wiki/project-evaluatie)
+* [ ℹ Gebruikte bronnen](https://github.com/Kboere/Tech-Track-23-24/wiki/bronnen)
 
 
 ***
