@@ -4,7 +4,7 @@ Het is de laatste week van ons project en hebben maar een 3 dagen om alles af te
 
 Qua programmeren was ik deze week veel aan het proberen, denk aan effecten toevoegen zodat het nog interactievere wordt of kleine animaties, maar veel hiervan werkte niet zoals ik wilde of maakt het project te onoverzichtelijk en pasde eigenlijk niet zo goed bij wat ik wilde bereiken + dat er weer meer code kapot ging dan dat het werkte en ook dat zorgde voor wat hoofdpijn die je in de laatste week niet wil hebben. Mooi keerpunt dus.. niet gaan spelen met code in de laatste week, dat zorgt voor meer problemen dan dat je lief hebt.
 
-Maandag en Woensdag zijn we op school verder gegaan met project, hierbij konden we vragen stellen als we nog ergens mee zaten.
+Maandag en Woensdag zijn we op school verder gegaan met project, hierbij konden we vragen stellen als we nog ergens mee zaten. Het einde is inzicht, Vrijdag hebben we het mondelinge gesprek dus daar ben ik mij nu aan het voorbereiden voor.
 
 Dingen die ik uit deze week nog is wil gaan onderzoeken of beter begrijpen:
 - GSAP  nu animaties, en met name scrolltrigger
